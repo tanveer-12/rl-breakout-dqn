@@ -5,13 +5,17 @@ No hand-crafted rules. No hints. Just pixels in, actions out - and a peak score 
 
 ---
 
-## Demo
-**Test Video**
-![Test Video](videos/TESTVIDEO.gif)
+## Result
 
-![Learning Curve](learning_curve.png)
+<p align="center">
+  <img src="videos/TESTVIDEO.gif" width="400"/><br/>
+  <strong>Test Video</strong>
+</p>
 
----
+<p align="center">
+  <img src="learning_curve.png"/>
+</p>
+
 
 ## How Does It Actually Work?
 
